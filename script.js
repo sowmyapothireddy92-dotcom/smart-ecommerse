@@ -12,16 +12,4 @@ if(close){
     })
 }
 
-function addToCart() {
-  let cart = JSON.parse(localStorage.getItem("cart")) || [];
 
-  cart.push({
-    name: "Men T-Shirt",
-    price: "$139",
-    qty: 1,
-    image: "images/products/n1.jpg"
-  });
-
-  localStorage.setItem("cart", JSON.stringify(cart));
-  window.location.href = "cart.html";
-}
